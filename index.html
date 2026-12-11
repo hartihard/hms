@@ -6,6 +6,7 @@
   <title>HMS – Hartmann Management Software</title>
   <meta name="description" content="HMS – Büro- und Dispositionssoftware für Abschlepp- und Transportbetriebe. Läuft lokal in Ihrem Betrieb, ohne Cloud-Zwang.">
   <link rel="stylesheet" href="style.css">
+  <script src="zaehler.js" defer></script>
 </head>
 <body>
   <header class="site">
@@ -27,7 +28,7 @@
         <p>Schluss mit Zettelwirtschaft und doppelter Erfassung: Auftragsannahme, Disposition, Fahrer-App und Abrechnung in einem System.</p>
         <p class="claim"><strong>Kein Cloud-Zwang.</strong> HMS läuft auf Ihrem eigenen Rechner im Betrieb. Ihre Daten bleiben bei Ihnen.</p>
         <div class="actions">
-          <a class="btn btn-primary" href="#kontakt">Kontakt aufnehmen</a>
+          <a class="btn btn-primary" data-klick="klick-kontakt-button" href="#kontakt">Kontakt aufnehmen</a>
           <a class="btn btn-ghost" href="#software">Funktionen ansehen</a>
         </div>
       </div>
@@ -113,8 +114,8 @@
           <h2 id="kontakt-title">Kontakt</h2>
           <p><strong>Daniel Hartmann</strong><br>HMS – Hartmann Management Software</p>
           <p>Bahnhofstraße 13f<br>77767 Appenweier</p>
-          <p>Telefon: <a href="tel:+4917621481295">+49 176 21481295</a></p>
-          <p>E-Mail: <a href="mailto:info@hms-hartmann.de">info@hms-hartmann.de</a></p>
+          <p>Telefon: <a data-klick="klick-telefon" href="tel:+4917621481295">+49 176 21481295</a></p>
+          <p>E-Mail: <a data-klick="klick-email" href="mailto:info@hms-hartmann.de">info@hms-hartmann.de</a></p>
         </aside>
       </div>
     </section>
