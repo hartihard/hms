@@ -129,3 +129,15 @@ section.block .contact h2 { margin-bottom: 8px; }
 
 .hero .claim { margin-top: 20px; padding-left: 16px; border-left: 4px solid var(--signal); color: #fff; }
 .hero .claim strong { color: var(--signal); }
+
+.langs { margin: 18px 0 0; }
+.lang-switch { display: flex; gap: 4px; margin-left: auto; margin-right: 10px; }
+.lang-switch a { padding: 5px 7px; border-radius: var(--radius-s); color: #cfd6dd; font-size: .85rem; font-weight: 700; text-decoration: none; }
+.lang-switch a:hover { color: var(--signal); }
+.lang-switch a[aria-current] { background: var(--signal); color: var(--ink); }
+@media (max-width: 760px) {
+  header.site .wrap { flex-wrap: wrap; row-gap: 8px; }
+  .lang-switch { margin-right: -7px; }
+  header.site nav { flex-basis: 100%; }
+  header.site nav a:first-child { margin-left: 0; }
+}
