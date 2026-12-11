@@ -120,3 +120,9 @@ html { scroll-behavior: smooth; }
 section.block p.status { color: #7a5200; }
 section.block .contact p { color: #cfd6dd; }
 section.block .contact h2 { margin-bottom: 8px; }
+
+.products .card h3 { margin: 0; font-size: 1.5rem; }
+.soon { margin-top: 18px; padding: 24px; border: 2px dashed var(--signal); border-radius: var(--radius-l); }
+.soon h3 { margin: 0 0 14px; font-size: 1.25rem; }
+.soon .interfaces { display: grid; gap: 0 28px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); }
+.soon dd { margin-bottom: 6px; }
