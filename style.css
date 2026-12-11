@@ -126,3 +126,6 @@ section.block .contact h2 { margin-bottom: 8px; }
 .soon h3 { margin: 0 0 14px; font-size: 1.25rem; }
 .soon .interfaces { display: grid; gap: 0 28px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); }
 .soon dd { margin-bottom: 6px; }
+
+.hero .claim { margin-top: 20px; padding-left: 16px; border-left: 4px solid var(--signal); color: #fff; }
+.hero .claim strong { color: var(--signal); }
