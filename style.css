@@ -53,7 +53,7 @@ header.site nav a:hover { color: var(--signal); }
   font-weight: 700; font-size: .8rem; letter-spacing: .12em; text-transform: uppercase;
   padding: 4px 10px; border-radius: var(--radius-s);
 }
-.hero h1 { font-size: clamp(2.1rem, 1.2rem + 4vw, 3.6rem); line-height: 1.1; margin: 18px 0 16px; max-width: 16ch; }
+.hero h1 { font-size: clamp(1.8rem, 1.1rem + 4.2vw, 3.6rem); line-height: 1.1; margin: 18px 0 16px; max-width: 16ch; }
 .hero p { font-size: 1.15rem; color: #cfd6dd; max-width: 56ch; margin: 0; }
 
 .features { margin-top: -48px; }
@@ -79,7 +79,7 @@ section.block p { color: var(--ink-soft); max-width: 68ch; }
 .contact {
   background: var(--ink); color: #fff; border-radius: var(--radius-l); padding: 28px;
 }
-.contact h3 { margin-top: 0; color: var(--signal); }
+.contact h2 { margin-top: 0; color: var(--signal); }
 .contact a { color: #fff; }
 .contact p { color: #cfd6dd; margin: 6px 0; }
 
@@ -92,3 +92,31 @@ footer.site a { margin-right: 16px; }
 .legal h1 { font-size: 2rem; }
 .legal h2 { font-size: 1.2rem; margin-top: 32px; }
 .legal p, .legal li { color: var(--ink-soft); max-width: 72ch; }
+
+html { scroll-behavior: smooth; }
+[id] { scroll-margin-top: 24px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+.btn {
+  display: inline-block; padding: 12px 22px; border: 2px solid var(--signal);
+  border-radius: var(--radius-s); font-weight: 700; text-decoration: none;
+}
+.btn-primary, .btn-primary:hover, .btn-primary:focus-visible { background: var(--signal); color: var(--ink); }
+.btn-primary:hover { background: #ffc233; border-color: #ffc233; }
+.btn-ghost { color: #fff; }
+.btn-ghost:hover, .btn-ghost:focus-visible { background: rgba(242,169,0,.15); color: #fff; }
+
+.products { grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+.card h2 { margin: 0; font-size: 1.5rem; }
+.card ul { list-style: none; margin: 16px 0 0; padding: 0; }
+.card li { position: relative; padding: 9px 0 9px 22px; border-top: 1px solid var(--line); }
+.card li::before { content: ""; position: absolute; left: 0; top: 1.15em; width: 10px; height: 10px; background: var(--signal); transform: skewX(-20deg); }
+
+.interfaces { margin: 0; }
+.interfaces dt { font-weight: 700; font-size: 1.1rem; }
+.interfaces dd { margin: 2px 0 18px; color: var(--ink-soft); }
+.tag { margin-left: 8px; padding: 2px 8px; border: 1px solid var(--line); border-radius: var(--radius-s); font-size: .78rem; color: var(--ink-soft); white-space: nowrap; }
+section.block p.status { color: #7a5200; }
+section.block .contact p { color: #cfd6dd; }
+section.block .contact h2 { margin-bottom: 8px; }
