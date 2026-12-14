@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://www.hms-hartmann.de/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hms-hartmann.de/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hms-hartmann.de/en/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.hms-hartmann.de/pl/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://www.hms-hartmann.de/ro/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.hms-hartmann.de/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hms-hartmann.de/"/>
+  </url>
+  <url>
+    <loc>https://www.hms-hartmann.de/en/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hms-hartmann.de/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hms-hartmann.de/en/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.hms-hartmann.de/pl/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://www.hms-hartmann.de/ro/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.hms-hartmann.de/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hms-hartmann.de/"/>
+  </url>
+  <url>
+    <loc>https://www.hms-hartmann.de/pl/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hms-hartmann.de/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hms-hartmann.de/en/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.hms-hartmann.de/pl/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://www.hms-hartmann.de/ro/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.hms-hartmann.de/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hms-hartmann.de/"/>
+  </url>
+  <url>
+    <loc>https://www.hms-hartmann.de/ro/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hms-hartmann.de/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hms-hartmann.de/en/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.hms-hartmann.de/pl/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://www.hms-hartmann.de/ro/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.hms-hartmann.de/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hms-hartmann.de/"/>
+  </url>
+  <url>
+    <loc>https://www.hms-hartmann.de/tr/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hms-hartmann.de/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hms-hartmann.de/en/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.hms-hartmann.de/pl/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://www.hms-hartmann.de/ro/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.hms-hartmann.de/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hms-hartmann.de/"/>
+  </url>
+  <url><loc>https://www.hms-hartmann.de/impressum.html</loc></url>
+  <url><loc>https://www.hms-hartmann.de/datenschutz.html</loc></url>
+</urlset>
