@@ -58,7 +58,7 @@ def uebersetze(seite, kuerzel, texte, deutsch):
     for k in ("imprint", "privacy"):
         seite = ersetze(seite, f">{t[k]}</a>", f">{t[k]} ({t['legal_de']})</a>")
     seite = ersetze(seite, 'aria-label="Hauptnavigation"', 'aria-label="Menu"')
-    for datei in ("style.css", "zaehler.js", "impressum.html", "datenschutz.html"):
+    for datei in ("style.css", "zaehler.js", "impressum.html", "datenschutz.html", "video/hms-werbefilm.mp4", "video/hms-werbefilm.jpg"):
         seite = ersetze(seite, f'="{datei}"', f'="../{datei}"')
     return einbauen(seite, kuerzel)
 

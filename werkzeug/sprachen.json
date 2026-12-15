@@ -50,7 +50,9 @@
   "email": "E-Mail",
   "imprint": "Impressum",
   "privacy": "Datenschutz",
-  "legal_de": "auf Deutsch"
+  "legal_de": "auf Deutsch",
+  "video_h": "HMS im Überblick",
+  "video_p": "Der Werbefilm zeigt, wie HMS Disposition, Fahrer-App und Abrechnung verbindet."
  },
  "en": {
   "title": "Software for towing services and haulage companies",
@@ -103,7 +105,9 @@
   "email": "Email",
   "imprint": "Legal notice",
   "privacy": "Privacy policy",
-  "legal_de": "in German"
+  "legal_de": "in German",
+  "video_h": "HMS at a glance",
+  "video_p": "The film shows how HMS connects dispatch, driver app and billing."
  },
  "pl": {
   "title": "Oprogramowanie dla pomocy drogowej i firm transportowych",
@@ -156,7 +160,9 @@
   "email": "E-mail",
   "imprint": "Nota prawna",
   "privacy": "Ochrona danych",
-  "legal_de": "po niemiecku"
+  "legal_de": "po niemiecku",
+  "video_h": "HMS w skrócie",
+  "video_p": "Film pokazuje, jak HMS łączy dyspozycję, aplikację kierowcy i rozliczenia."
  },
  "ro": {
   "title": "Software pentru servicii de tractare și firme de transport",
@@ -209,7 +215,9 @@
   "email": "E-mail",
   "imprint": "Informații legale",
   "privacy": "Protecția datelor",
-  "legal_de": "în germană"
+  "legal_de": "în germană",
+  "video_h": "HMS pe scurt",
+  "video_p": "Filmul arată cum HMS leagă dispeceratul, aplicația șoferului și facturarea."
  },
  "tr": {
   "title": "Çekici hizmetleri ve nakliye şirketleri için yazılım",
@@ -262,6 +270,8 @@
   "email": "E-posta",
   "imprint": "Künye",
   "privacy": "Gizlilik",
-  "legal_de": "Almanca"
+  "legal_de": "Almanca",
+  "video_h": "HMS bir bakışta",
+  "video_p": "Film, HMS'in sevk, sürücü uygulaması ve faturalamayı nasıl birleştirdiğini gösterir."
  }
 }
