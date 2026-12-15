@@ -4,6 +4,7 @@
 Aufruf im Projektordner: python3 werkzeug/sprachen_bauen.py
 Bricht ab, wenn ein deutscher Text auf der Seite nicht mehr gefunden wird.
 """
+import hashlib
 import html
 import json
 import re
@@ -63,6 +64,11 @@ def uebersetze(seite, kuerzel, texte, deutsch):
     return einbauen(seite, kuerzel)
 
 
+def versioniere(seite, version):
+    """Haengt ?v=<Hash> an style.css, damit Browser nach Designaenderungen sofort neu laden."""
+    return re.sub(r'(href="(?:\.\./)?style\.css)(?:\?v=[0-9a-f]+)?"', lambda m: f'{m[1]}?v={version}"', seite)
+
+
 def main():
     texte = json.loads((WURZEL / "werkzeug" / "sprachen.json").read_text(encoding="utf-8"))
     deutsch = texte.pop("de")
@@ -70,13 +76,18 @@ def main():
         if set(eintraege) != set(deutsch):
             raise SystemExit(f"{kuerzel}: Schlüssel weichen ab: {set(eintraege) ^ set(deutsch)}")
     start = WURZEL / "index.html"
+    version = hashlib.sha256((WURZEL / "style.css").read_bytes()).hexdigest()[:8]
     seite = einbauen(start.read_text(encoding="utf-8"), "de")
+    seite = re.sub(r"style\.css\?v=[0-9a-f]+", "style.css", seite)
     ergebnisse = {k: uebersetze(seite, k, e, deutsch) for k, e in texte.items()}
-    start.write_text(seite, encoding="utf-8")
+    start.write_text(versioniere(seite, version), encoding="utf-8")
     for kuerzel, inhalt in ergebnisse.items():
         ordner = WURZEL / kuerzel
         ordner.mkdir(exist_ok=True)
-        (ordner / "index.html").write_text(inhalt, encoding="utf-8")
+        (ordner / "index.html").write_text(versioniere(inhalt, version), encoding="utf-8")
+    for name in ("impressum.html", "datenschutz.html"):
+        datei = WURZEL / name
+        datei.write_text(versioniere(datei.read_text(encoding="utf-8"), version), encoding="utf-8")
     print("Gebaut:", ", ".join(ergebnisse))
 
 
