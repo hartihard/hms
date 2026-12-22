@@ -62,8 +62,9 @@ def uebersetze(seite, kuerzel, texte, deutsch):
     for k in ("imprint", "privacy"):
         seite = ersetze(seite, f">{t[k]}</a>", f">{t[k]} ({t['legal_de']})</a>")
     seite = ersetze(seite, 'aria-label="Hauptnavigation"', 'aria-label="Menu"')
-    for datei in ("style.css", "zaehler.js", "impressum.html", "datenschutz.html", "favicon.svg", "video/hms-film-v2.mp4", "video/hms-film-v2.jpg",
-                  *(f"bilder/{n}.webp" for n in ("abschlepp-auftrag", "fahrer-app", "abschlepp-verwahrung", "truck-disposition", "truck-werkstatt"))):
+    for datei in ("style.css", "zaehler.js", "impressum.html", "datenschutz.html", "favicon.svg", "video/hms-film-v2.mp4", "video/hms-film-v2.jpg", "video/hms-truck-film.mp4", "video/hms-truck-film.jpg",
+                  *(f"bilder/{n}.webp" for n in ("abschlepp-auftrag", "fahrer-app", "abschlepp-verwahrung", "truck-disposition", "truck-werkstatt",
+                                              "truck-rahmenauftraege", "truck-schuettgut", "truck-schwertransport", "truck-maengel", "truck-reifenhotel", "truck-kostenvoranschlag", "truck-offene-posten", "truck-dienstplan", "truck-fahrer-app"))):
         seite = ersetze(seite, f'="{datei}"', f'="../{datei}"')
     return einbauen(seite, kuerzel)
 

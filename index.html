@@ -12,7 +12,7 @@
   <link rel="alternate" hreflang="ro" href="https://www.hms-hartmann.de/ro/">
   <link rel="alternate" hreflang="tr" href="https://www.hms-hartmann.de/tr/">
   <link rel="alternate" hreflang="x-default" href="https://www.hms-hartmann.de/">
-  <link rel="stylesheet" href="style.css?v=fb2425b7">
+  <link rel="stylesheet" href="style.css?v=453f44f6">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="HMS – Hartmann Management Software">
@@ -52,6 +52,7 @@
       <!--SPRACHEN--><div class="lang-switch" role="group" aria-label="Sprache / Language"><a href="./" lang="de" hreflang="de" title="Deutsch" aria-label="Deutsch" aria-current="true">DE</a><a href="./en/" lang="en" hreflang="en" title="English" aria-label="English">EN</a><a href="./pl/" lang="pl" hreflang="pl" title="Polski" aria-label="Polski">PL</a><a href="./ro/" lang="ro" hreflang="ro" title="Română" aria-label="Română">RO</a><a href="./tr/" lang="tr" hreflang="tr" title="Türkçe" aria-label="Türkçe">TR</a></div>
       <nav aria-label="Hauptnavigation">
         <a href="#software">Software</a>
+        <a href="#truck">HMS Truck</a>
         <a href="#fragen">Fragen</a>
         <a href="#kontakt">Kontakt</a>
       </nav>
@@ -113,6 +114,7 @@
             <li>Prüffristen für HU, AU, SP, UVV und Fahrtenschreiber</li>
             <li>Rechnungen und Mahnwesen</li>
           </ul>
+          <p class="more"><a href="#truck">Alle Bereiche von HMS Truck</a></p>
           <p class="card-langs">Sprachen: DE · EN · PL · RO · TR</p>
         </article>
       </div>
@@ -120,14 +122,86 @@
 
     <section class="block shots" aria-labelledby="shots-title">
       <div class="wrap">
-        <h2 id="shots-title">So sieht HMS aus</h2>
+        <h2 id="shots-title">So sieht HMS Abschlepp aus</h2>
         <p>Echte Ansichten aus dem Programm mit Beispieldaten. Zum Vergrößern antippen.</p>
         <div class="shot-grid">
           <figure class=""><a href="bilder/abschlepp-auftrag.webp"><img src="bilder/abschlepp-auftrag.webp" alt="" width="1500" height="718" loading="lazy"><span class="cap">HMS Abschlepp: Auftrag aufnehmen</span></a></figure>
           <figure class="phone"><a href="bilder/fahrer-app.webp"><img src="bilder/fahrer-app.webp" alt="" width="720" height="1503" loading="lazy"><span class="cap">Fahrer-App: Schritt für Schritt durch den Einsatz</span></a></figure>
           <figure class=""><a href="bilder/abschlepp-verwahrung.webp"><img src="bilder/abschlepp-verwahrung.webp" alt="" width="1500" height="798" loading="lazy"><span class="cap">HMS Abschlepp: Kundenbesuch in der Verwahrung</span></a></figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="truck" class="truck" aria-labelledby="truck-title">
+      <div class="wrap">
+        <h2 id="truck-title">HMS Truck: die ganze Spedition in einem Programm</h2>
+        <p class="lead">Planung, Fahrer-App, Fuhrpark, Werkstatt, Lager, Personal und Rechnungen greifen ineinander.</p>
+        <div class="areas">
+          <div>
+            <h3>Disposition</h3>
+            <ul>
+              <li>Aufträge zu Touren verbinden, Konflikte vor dem Zuweisen prüfen</li>
+              <li>Rahmenaufträge mit vielen Fahrten für denselben Kunden</li>
+              <li>Begegnungsverkehr und Ladeeinheiten verwalten</li>
+              <li>Betriebslage: laufende Fahrten, gesperrte Fahrzeuge, offene Mängel</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Schüttgut und Schwertransport</h3>
+            <ul>
+              <li>Zulässige Ladung und Zahl der Fahrten berechnen</li>
+              <li>Gewichte und Wiegescheine erfassen</li>
+              <li>Maße und Gewichte gegen die Regelgrenzen vorprüfen</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Fahrer-App</h3>
+            <ul>
+              <li>Touren und Fahrten Schritt für Schritt melden</li>
+              <li>Abfahrtskontrolle und Mängelmeldung</li>
+              <li>Arbeitszeit, Aufgaben und Urlaubsantrag</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Fuhrpark und Werkstatt</h3>
+            <ul>
+              <li>Kritische Mängel sperren das Fahrzeug für die Planung</li>
+              <li>Werkstattkalender, Aufträge und Kostenvoranschläge</li>
+              <li>Reifenhotel mit Lagerplatz und Profiltiefe</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Lager und Baustelle</h3>
+            <ul>
+              <li>Bestände je Lagerort, Wareneingang und Inventur</li>
+              <li>Baustellenlogistik als eigenes Modul</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Personal und Rechnungen</h3>
+            <ul>
+              <li>Dienstplan, Arbeitszeit, Urlaub und Krankmeldungen</li>
+              <li>Rechnungen, Zahlungen, offene Posten und Mahnwesen</li>
+            </ul>
+          </div>
+        </div>
+        <h3 class="sub">HMS Truck im Film</h3>
+        <video controls preload="none" playsinline poster="video/hms-truck-film.jpg" width="1920" height="1080">
+          <source src="video/hms-truck-film.mp4" type="video/mp4">
+        </video>
+        <h3 class="sub">Ansichten aus HMS Truck</h3>
+        <div class="shot-grid">
           <figure class=""><a href="bilder/truck-disposition.webp"><img src="bilder/truck-disposition.webp" alt="" width="1500" height="716" loading="lazy"><span class="cap">HMS Truck: Tour planen und auf Konflikte prüfen</span></a></figure>
+          <figure class="phone"><a href="bilder/truck-fahrer-app.webp"><img src="bilder/truck-fahrer-app.webp" alt="" width="720" height="1409" loading="lazy"><span class="cap">Fahrer-App: eine Fahrt melden</span></a></figure>
+          <figure class=""><a href="bilder/truck-schwertransport.webp"><img src="bilder/truck-schwertransport.webp" alt="" width="1500" height="711" loading="lazy"><span class="cap">Vorprüfung Schwertransport</span></a></figure>
+          <figure class=""><a href="bilder/truck-rahmenauftraege.webp"><img src="bilder/truck-rahmenauftraege.webp" alt="" width="1500" height="745" loading="lazy"><span class="cap">Rahmenaufträge</span></a></figure>
+          <figure class=""><a href="bilder/truck-maengel.webp"><img src="bilder/truck-maengel.webp" alt="" width="1500" height="745" loading="lazy"><span class="cap">Mängel und gesperrte Fahrzeuge</span></a></figure>
+          <figure class=""><a href="bilder/truck-schuettgut.webp"><img src="bilder/truck-schuettgut.webp" alt="" width="1500" height="707" loading="lazy"><span class="cap">Schüttgutrechner</span></a></figure>
+          <figure class=""><a href="bilder/truck-dienstplan.webp"><img src="bilder/truck-dienstplan.webp" alt="" width="1500" height="755" loading="lazy"><span class="cap">Dienstplan</span></a></figure>
           <figure class=""><a href="bilder/truck-werkstatt.webp"><img src="bilder/truck-werkstatt.webp" alt="" width="1500" height="716" loading="lazy"><span class="cap">HMS Truck: Werkstattkalender</span></a></figure>
+          <figure class=""><a href="bilder/truck-kostenvoranschlag.webp"><img src="bilder/truck-kostenvoranschlag.webp" alt="" width="1500" height="717" loading="lazy"><span class="cap">Kostenvoranschläge</span></a></figure>
+          <figure class=""><a href="bilder/truck-reifenhotel.webp"><img src="bilder/truck-reifenhotel.webp" alt="" width="1500" height="750" loading="lazy"><span class="cap">Reifenhotel</span></a></figure>
+          <figure class=""><a href="bilder/truck-offene-posten.webp"><img src="bilder/truck-offene-posten.webp" alt="" width="1500" height="717" loading="lazy"><span class="cap">Offene Posten</span></a></figure>
         </div>
       </div>
     </section>
