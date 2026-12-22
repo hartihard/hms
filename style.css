@@ -181,16 +181,20 @@ section.block p.direct { color: var(--ink); }
 }
 .legal h1 { font-size: clamp(1.5rem, 7vw, 2rem); hyphens: auto; overflow-wrap: anywhere; }
 
-/* HMS Truck: eigener Bereich */
-.card .more { margin-top: 14px; font-weight: 700; }
-.truck { background: var(--ink); color: #fff; margin-top: 72px; padding: 72px 0 80px; }
-.truck h2 { font-size: clamp(1.7rem, 1.1rem + 2.6vw, 2.8rem); line-height: 1.12; margin: 0 0 14px; max-width: 22ch; }
-.truck .lead { color: #cfd6dd; font-size: 1.15rem; max-width: 60ch; margin: 0; }
-.truck .areas { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 34px 32px; margin-top: 40px; }
-.truck .areas h3 { margin: 0 0 10px; font-size: 1.2rem; color: var(--signal); }
-.truck .areas ul { margin: 0; padding: 0; list-style: none; }
-.truck .areas li { padding: 9px 0; border-top: 1px solid rgba(255, 255, 255, .18); color: #e6eaee; }
-.truck .sub { margin: 56px 0 18px; font-size: 1.4rem; }
-.truck video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #000; border-radius: var(--radius-l); }
-.truck .shot-grid a { color: #fff; }
-.truck .shot-grid img { border-color: rgba(255, 255, 255, .3); }
+/* Hauptseite mit zwei Produktseiten 23.12.2026 */
+header.site nav a[aria-current] { color: var(--signal); font-weight: 700; }
+.duo { display: grid; gap: 28px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); }
+.product { display: flex; flex-direction: column; background: var(--ink); color: #fff; border-radius: var(--radius-l); overflow: hidden; }
+.product img { display: block; width: 100%; height: auto; }
+.product div { display: flex; flex-direction: column; flex: 1; align-items: flex-start; padding: 26px 28px 30px; }
+.product h3 { margin: 0; font-size: 2rem; line-height: 1.1; }
+section.block .product p { margin: 10px 0 0; color: #cfd6dd; }
+section.block .product .for { margin-top: 6px; color: var(--signal); font-weight: 700; }
+.product .btn { margin-top: auto; }
+section.block .product p:last-of-type { margin-bottom: 24px; }
+.areas { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 34px 32px; margin-top: 26px; }
+.areas h3 { margin: 0 0 10px; padding-top: 12px; border-top: 5px solid var(--signal); font-size: 1.25rem; }
+.areas ul { margin: 0; padding: 0; list-style: none; }
+.areas li { padding: 9px 0; border-top: 1px solid var(--line); }
+.areas li:first-child { border-top: 0; }
+.hero .langs { margin-top: 22px; font-size: .95rem; }

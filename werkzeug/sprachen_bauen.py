@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Baut /en /pl /ro /tr aus index.html und werkzeug/sprachen.json.
+"""Baut /en /pl /ro /tr (je Hauptseite, abschlepp/, truck/) und sitemap.xml aus den deutschen Seiten und werkzeug/sprachen.json.
 
 Aufruf im Projektordner: python3 werkzeug/sprachen_bauen.py
-Bricht ab, wenn ein deutscher Text auf der Seite nicht mehr gefunden wird.
+Bricht ab, wenn ein deutscher Text auf keiner Seite mehr gefunden wird.
 """
 import hashlib
 import html
@@ -12,30 +12,49 @@ from pathlib import Path
 
 WURZEL = Path(__file__).resolve().parents[1]
 BASIS = "https://www.hms-hartmann.de/"
+# Unterordner: (Schlüssel für den Titel, Schlüssel für die Beschreibung)
+SEITEN = {"": ("title", ("claim_b", "claim")), "abschlepp/": ("a_title", ("a_p",)), "truck/": ("k_title", ("tk_p",))}
+NUR_KOPF = ("title", "a_title", "k_title", "legal_de")
+DATEIEN = ("style.css", "zaehler.js", "impressum.html", "datenschutz.html", "favicon.svg", "video/", "bilder/")
 NAMEN = {"de": "Deutsch", "en": "English", "pl": "Polski", "ro": "Română", "tr": "Türkçe"}
 
 
-def umschalter(aktiv):
-    prefix = "./" if aktiv == "de" else "../"
+def umschalter(aktiv, unter):
+    hoch = "../" * (unter.count("/") + (aktiv != "de"))
     links = []
     for kuerzel, name in NAMEN.items():
-        ziel = prefix if kuerzel == "de" else f"{prefix}{kuerzel}/"
+        ziel = (hoch or "./") + ("" if kuerzel == "de" else f"{kuerzel}/") + unter
         markierung = ' aria-current="true"' if kuerzel == aktiv else ""
         links.append(f'<a href="{ziel}" lang="{kuerzel}" hreflang="{kuerzel}" title="{name}" aria-label="{name}"{markierung}>{kuerzel.upper()}</a>')
     return '<div class="lang-switch" role="group" aria-label="Sprache / Language">' + "".join(links) + "</div>"
 
 
-def hreflang(aktiv):
-    adresse = lambda k: BASIS if k == "de" else f"{BASIS}{k}/"
-    zeilen = [f'<link rel="canonical" href="{adresse(aktiv)}">']
-    zeilen += [f'<link rel="alternate" hreflang="{k}" href="{adresse(k)}">' for k in NAMEN]
-    zeilen.append(f'<link rel="alternate" hreflang="x-default" href="{BASIS}">')
+def adresse(kuerzel, unter):
+    return BASIS + ("" if kuerzel == "de" else f"{kuerzel}/") + unter
+
+
+def hreflang(aktiv, unter):
+    zeilen = [f'<link rel="canonical" href="{adresse(aktiv, unter)}">']
+    zeilen += [f'<link rel="alternate" hreflang="{k}" href="{adresse(k, unter)}">' for k in NAMEN]
+    zeilen.append(f'<link rel="alternate" hreflang="x-default" href="{adresse("de", unter)}">')
     return "\n  ".join(zeilen)
 
 
-def einbauen(seite, aktiv):
-    seite = re.sub(r"<!--SPRACHEN-->.*", lambda _: "<!--SPRACHEN-->" + umschalter(aktiv), seite)
-    return re.sub(r"<!--HREFLANG-->.*?(?=\n  <link rel=\"stylesheet\")", lambda _: "<!--HREFLANG-->" + hreflang(aktiv), seite, flags=re.S)
+def sitemap():
+    zeilen = ['<?xml version="1.0" encoding="UTF-8"?>',
+              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
+    for unter in SEITEN:
+        for aktiv in NAMEN:
+            zeilen += ["  <url>", f"    <loc>{adresse(aktiv, unter)}</loc>"]
+            zeilen += [f'    <xhtml:link rel="alternate" hreflang="{k}" href="{adresse(k, unter)}"/>' for k in NAMEN]
+            zeilen += [f'    <xhtml:link rel="alternate" hreflang="x-default" href="{adresse("de", unter)}"/>', "  </url>"]
+    zeilen += [f"  <url><loc>{BASIS}{name}</loc></url>" for name in ("impressum.html", "datenschutz.html")]
+    return "\n".join(zeilen + ["</urlset>"]) + "\n"
+
+
+def einbauen(seite, aktiv, unter):
+    seite = re.sub(r"<!--SPRACHEN-->.*", lambda _: "<!--SPRACHEN-->" + umschalter(aktiv, unter), seite)
+    return re.sub(r"<!--HREFLANG-->.*?(?=\n  <link rel=\"stylesheet\")", lambda _: "<!--HREFLANG-->" + hreflang(aktiv, unter), seite, flags=re.S)
 
 
 def ersetze(text, alt, neu):
@@ -44,34 +63,37 @@ def ersetze(text, alt, neu):
     return text.replace(alt, neu)
 
 
-def uebersetze(seite, kuerzel, texte, deutsch):
+def uebersetze(seite, kuerzel, texte, deutsch, unter, gefunden):
     t = {k: html.escape(v, quote=False) for k, v in texte.items()}
     d = {k: html.escape(v, quote=False) for k, v in deutsch.items()}
+    titel_schluessel, text_schluessel = SEITEN[unter]
+    titel = texte[titel_schluessel] + (" | HMS Hartmann" if not unter else " | HMS")
+    beschreibung = " ".join(texte[k] for k in text_schluessel)
+    if not unter:
+        beschreibung = f"{texte['title']}. {beschreibung}"
     seite = ersetze(seite, '<html lang="de">', f'<html lang="{kuerzel}">')
-    seite = re.sub(r"<title>.*?</title>", lambda _: f"<title>{t['title']} | HMS Hartmann</title>", seite)
-    seite = re.sub(r'(<meta name="description" content=").*?(">)', lambda m: m[1] + html.escape(f"{texte['title']}. {texte['claim_b']} {texte['claim']}") + m[2], seite)
-    beschreibung = html.escape(f"{texte['title']}. {texte['claim_b']} {texte['claim']}")
-    seite = re.sub(r'(<meta property="og:title" content=").*?(">)', lambda m: m[1] + html.escape(f"{texte['title']} | HMS Hartmann") + m[2], seite)
-    seite = re.sub(r'(<meta property="og:description" content=").*?(">)', lambda m: m[1] + beschreibung + m[2], seite)
+    seite = re.sub(r"<title>.*?</title>", lambda _: f"<title>{html.escape(titel, quote=False)}</title>", seite)
+    for feld, wert in (('name="description"', beschreibung), ('property="og:title"', titel), ('property="og:description"', beschreibung)):
+        seite = re.sub(rf'(<meta {feld} content=").*?(">)', lambda m: m[1] + html.escape(wert) + m[2], seite)
     # Lange Texte zuerst, jeweils nur als vollständiger Textknoten.
-    for k in sorted((k for k in d if k not in ("title", "legal_de")), key=lambda k: -len(d[k])):
+    for k in sorted((k for k in d if k not in NUR_KOPF), key=lambda k: -len(d[k])):
         muster = re.compile(r"(>\s*)" + re.escape(d[k]) + r"(\s*<|:\s*<)")
         seite, anzahl = muster.subn(lambda m: m[1] + t[k] + m[2], seite)
-        if not anzahl:
-            raise SystemExit(f"Deutscher Text nicht gefunden ({k}): {d[k]!r}")
+        if anzahl:
+            gefunden.add(k)
     for k in ("imprint", "privacy"):
         seite = ersetze(seite, f">{t[k]}</a>", f">{t[k]} ({t['legal_de']})</a>")
     seite = ersetze(seite, 'aria-label="Hauptnavigation"', 'aria-label="Menu"')
-    for datei in ("style.css", "zaehler.js", "impressum.html", "datenschutz.html", "favicon.svg", "video/hms-film-v2.mp4", "video/hms-film-v2.jpg", "video/hms-truck-film.mp4", "video/hms-truck-film.jpg",
-                  *(f"bilder/{n}.webp" for n in ("abschlepp-auftrag", "fahrer-app", "abschlepp-verwahrung", "truck-disposition", "truck-werkstatt",
-                                              "truck-rahmenauftraege", "truck-schuettgut", "truck-schwertransport", "truck-maengel", "truck-reifenhotel", "truck-kostenvoranschlag", "truck-offene-posten", "truck-dienstplan", "truck-fahrer-app"))):
-        seite = ersetze(seite, f'="{datei}"', f'="../{datei}"')
-    return einbauen(seite, kuerzel)
+    # Gemeinsame Dateien liegen eine Ebene höher als bei der deutschen Seite.
+    hoch = "../" * unter.count("/")
+    for datei in DATEIEN:
+        seite = ersetze(seite, f'="{hoch}{datei}', f'="../{hoch}{datei}')
+    return einbauen(seite, kuerzel, unter)
 
 
 def versioniere(seite, version):
     """Haengt ?v=<Hash> an style.css, damit Browser nach Designaenderungen sofort neu laden."""
-    return re.sub(r'(href="(?:\.\./)?style\.css)(?:\?v=[0-9a-f]+)?"', lambda m: f'{m[1]}?v={version}"', seite)
+    return re.sub(r'(href="(?:\.\./)*style\.css)(?:\?v=[0-9a-f]+)?"', lambda m: f'{m[1]}?v={version}"', seite)
 
 
 def main():
@@ -80,20 +102,26 @@ def main():
     for kuerzel, eintraege in texte.items():
         if set(eintraege) != set(deutsch):
             raise SystemExit(f"{kuerzel}: Schlüssel weichen ab: {set(eintraege) ^ set(deutsch)}")
-    start = WURZEL / "index.html"
     version = hashlib.sha256((WURZEL / "style.css").read_bytes()).hexdigest()[:8]
-    seite = einbauen(start.read_text(encoding="utf-8"), "de")
-    seite = re.sub(r"style\.css\?v=[0-9a-f]+", "style.css", seite)
-    ergebnisse = {k: uebersetze(seite, k, e, deutsch) for k, e in texte.items()}
-    start.write_text(versioniere(seite, version), encoding="utf-8")
-    for kuerzel, inhalt in ergebnisse.items():
-        ordner = WURZEL / kuerzel
-        ordner.mkdir(exist_ok=True)
-        (ordner / "index.html").write_text(versioniere(inhalt, version), encoding="utf-8")
+    gefunden, ausgaben = set(), {}
+    for unter in SEITEN:
+        start = WURZEL / unter / "index.html"
+        seite = einbauen(start.read_text(encoding="utf-8"), "de", unter)
+        seite = re.sub(r"style\.css\?v=[0-9a-f]+", "style.css", seite)
+        ausgaben[start] = seite
+        for kuerzel, eintraege in texte.items():
+            ausgaben[WURZEL / kuerzel / unter / "index.html"] = uebersetze(seite, kuerzel, eintraege, deutsch, unter, gefunden)
+    fehlend = set(deutsch) - set(NUR_KOPF) - gefunden
+    if fehlend:
+        raise SystemExit(f"Deutsche Texte auf keiner Seite gefunden: {sorted(fehlend)}")
+    for ziel, inhalt in ausgaben.items():
+        ziel.parent.mkdir(parents=True, exist_ok=True)
+        ziel.write_text(versioniere(inhalt, version), encoding="utf-8")
+    (WURZEL / "sitemap.xml").write_text(sitemap(), encoding="utf-8")
     for name in ("impressum.html", "datenschutz.html"):
         datei = WURZEL / name
         datei.write_text(versioniere(datei.read_text(encoding="utf-8"), version), encoding="utf-8")
-    print("Gebaut:", ", ".join(ergebnisse))
+    print("Gebaut:", len(ausgaben), "Seiten")
 
 
 if __name__ == "__main__":

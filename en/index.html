@@ -12,7 +12,7 @@
   <link rel="alternate" hreflang="ro" href="https://www.hms-hartmann.de/ro/">
   <link rel="alternate" hreflang="tr" href="https://www.hms-hartmann.de/tr/">
   <link rel="alternate" hreflang="x-default" href="https://www.hms-hartmann.de/">
-  <link rel="stylesheet" href="../style.css?v=453f44f6">
+  <link rel="stylesheet" href="../style.css?v=abf593d2">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="HMS – Hartmann Management Software">
@@ -51,8 +51,8 @@
       <a class="logo" href="./">H<span>M</span>S</a>
       <!--SPRACHEN--><div class="lang-switch" role="group" aria-label="Sprache / Language"><a href="../" lang="de" hreflang="de" title="Deutsch" aria-label="Deutsch">DE</a><a href="../en/" lang="en" hreflang="en" title="English" aria-label="English" aria-current="true">EN</a><a href="../pl/" lang="pl" hreflang="pl" title="Polski" aria-label="Polski">PL</a><a href="../ro/" lang="ro" hreflang="ro" title="Română" aria-label="Română">RO</a><a href="../tr/" lang="tr" hreflang="tr" title="Türkçe" aria-label="Türkçe">TR</a></div>
       <nav aria-label="Menu">
-        <a href="#software">Software</a>
-        <a href="#truck">HMS Truck</a>
+        <a href="abschlepp/">HMS Abschlepp</a>
+        <a href="truck/">HMS Truck</a>
         <a href="#fragen">FAQ</a>
         <a href="#kontakt">Contact</a>
       </nav>
@@ -68,7 +68,8 @@
         <p class="claim"><strong>Your data, no forced cloud.</strong> HMS runs on your own computer at your premises. Your drivers stay connected on the road via the app.</p>
         <div class="actions">
           <a class="btn btn-primary" data-klick="klick-kontakt-button" href="#kontakt">Book a live demo</a>
-          <a class="btn btn-ghost" href="#software">View modules</a>
+          <a class="btn btn-ghost" href="abschlepp/">See HMS Abschlepp</a>
+          <a class="btn btn-ghost" href="truck/">See HMS Truck</a>
         </div>
         <ul class="trust">
           <li>Local data storage</li>
@@ -78,131 +79,39 @@
       </div>
     </section>
 
+    <section id="software" class="block" aria-labelledby="produkte-title">
+      <div class="wrap">
+        <h2 id="produkte-title">Two programs, one system</h2>
+        <div class="duo">
+        <article class="product">
+          <a href="abschlepp/" tabindex="-1" aria-hidden="true"><img src="../bilder/abschlepp-auftrag.webp" alt="" width="1500" height="718"></a>
+          <div>
+            <h3>HMS Abschlepp</h3>
+            <p class="for">For towing and breakdown services</p>
+            <p>Take the call, send the driver, store the vehicle and bill the job.</p>
+            <a class="btn btn-primary" data-klick="klick-zu-abschlepp" href="abschlepp/">See HMS Abschlepp</a>
+          </div>
+        </article>
+        <article class="product">
+          <a href="truck/" tabindex="-1" aria-hidden="true"><img src="../bilder/truck-disposition.webp" alt="" width="1500" height="716"></a>
+          <div>
+            <h3>HMS Truck</h3>
+            <p class="for">For haulage and transport companies</p>
+            <p>Plan tours, manage fleet and workshop, schedule staff and write invoices.</p>
+            <a class="btn btn-primary" data-klick="klick-zu-truck" href="truck/">See HMS Truck</a>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
+
     <section class="video" aria-labelledby="video-title">
       <div class="wrap">
         <h2 id="video-title">HMS in one minute</h2>
         <p>Real screens from the software: from the call to the driver app to the invoice. Video in German.</p>
-        <video controls preload="none" playsinline poster="../video/hms-film-v2.jpg" width="1920" height="1080">
-          <source src="../video/hms-film-v2.mp4" type="video/mp4">
+        <video data-film="film-hauptseite" controls preload="none" playsinline poster="../video/hms-film-v2.jpg" width="1920" height="1080">
+          <source src="../video/hms-film-v2.mp4" type="../video/mp4">
         </video>
-      </div>
-    </section>
-
-    <section id="software" class="features" aria-label="Software">
-      <div class="wrap grid products">
-        <article class="card">
-          <h2>HMS Abschlepp</h2>
-          <p>For towing and breakdown services</p>
-          <ul>
-            <li>From the emergency call through dispatch to the completed job</li>
-            <li>Take several calls at once, each in its own tab</li>
-            <li>Driver app with photos and scene documentation before work starts</li>
-            <li>Vehicle storage with storage fees, release and a record of customer visits</li>
-            <li>Invoicing with night, weekend and recovery surcharges</li>
-            <li>Dedicated workflows for truck recovery and high-voltage vehicles</li>
-            <li>Driver emergency call: tap three times and the office gets an alarm</li>
-          </ul>
-          <p class="card-langs">Languages: DE · EN · PL · RO · TR</p>
-        </article>
-        <article class="card">
-          <h2>HMS Truck</h2>
-          <p>For haulage and transport companies</p>
-          <ul>
-            <li>Plan orders and tours</li>
-            <li>Connect fleet, workshop and warehouse</li>
-            <li>Duty roster and working time recording</li>
-            <li>Inspection deadlines for German HU, AU, SP and UVV checks and tachographs</li>
-            <li>Invoices and payment reminders</li>
-          </ul>
-          <p class="more"><a href="#truck">All areas of HMS Truck</a></p>
-          <p class="card-langs">Languages: DE · EN · PL · RO · TR</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="block shots" aria-labelledby="shots-title">
-      <div class="wrap">
-        <h2 id="shots-title">A look at HMS Abschlepp</h2>
-        <p>Real screens with sample data, shown in German. Tap to enlarge.</p>
-        <div class="shot-grid">
-          <figure class=""><a href="../bilder/abschlepp-auftrag.webp"><img src="../bilder/abschlepp-auftrag.webp" alt="" width="1500" height="718" loading="lazy"><span class="cap">HMS Abschlepp: taking a job</span></a></figure>
-          <figure class="phone"><a href="../bilder/fahrer-app.webp"><img src="../bilder/fahrer-app.webp" alt="" width="720" height="1503" loading="lazy"><span class="cap">Driver app: step by step through the job</span></a></figure>
-          <figure class=""><a href="../bilder/abschlepp-verwahrung.webp"><img src="../bilder/abschlepp-verwahrung.webp" alt="" width="1500" height="798" loading="lazy"><span class="cap">HMS Abschlepp: customer visit in vehicle storage</span></a></figure>
-        </div>
-      </div>
-    </section>
-
-    <section id="truck" class="truck" aria-labelledby="truck-title">
-      <div class="wrap">
-        <h2 id="truck-title">HMS Truck: your whole haulage business in one program</h2>
-        <p class="lead">Planning, driver app, fleet, workshop, warehouse, staff and invoices work together.</p>
-        <div class="areas">
-          <div>
-            <h3>Dispatch</h3>
-            <ul>
-              <li>Combine orders into tours and check for conflicts before assigning</li>
-              <li>Framework orders with many trips for the same customer</li>
-              <li>Manage relay meetings and load units</li>
-              <li>Live overview: running trips, blocked vehicles, open defects</li>
-            </ul>
-          </div>
-          <div>
-            <h3>Bulk and heavy haulage</h3>
-            <ul>
-              <li>Calculate the permitted load and number of trips</li>
-              <li>Record weights and weighbridge tickets</li>
-              <li>Pre-check dimensions and weights against standard limits</li>
-            </ul>
-          </div>
-          <div>
-            <h3>Driver app</h3>
-            <ul>
-              <li>Report tours and trips step by step</li>
-              <li>Pre-departure check and defect reports</li>
-              <li>Working time, tasks and leave requests</li>
-            </ul>
-          </div>
-          <div>
-            <h3>Fleet and workshop</h3>
-            <ul>
-              <li>Critical defects block the vehicle from planning</li>
-              <li>Workshop calendar, jobs and quotes</li>
-              <li>Tyre storage with location and tread depth</li>
-            </ul>
-          </div>
-          <div>
-            <h3>Warehouse and construction sites</h3>
-            <ul>
-              <li>Stock per location, goods receipt and stocktaking</li>
-              <li>Construction site logistics as a separate module</li>
-            </ul>
-          </div>
-          <div>
-            <h3>Staff and invoices</h3>
-            <ul>
-              <li>Rota, working time, leave and sick notes</li>
-              <li>Invoices, payments, open items and reminders</li>
-            </ul>
-          </div>
-        </div>
-        <h3 class="sub">HMS Truck on film</h3>
-        <video controls preload="none" playsinline poster="../video/hms-truck-film.jpg" width="1920" height="1080">
-          <source src="../video/hms-truck-film.mp4" type="video/mp4">
-        </video>
-        <h3 class="sub">Screens from HMS Truck</h3>
-        <div class="shot-grid">
-          <figure class=""><a href="../bilder/truck-disposition.webp"><img src="../bilder/truck-disposition.webp" alt="" width="1500" height="716" loading="lazy"><span class="cap">HMS Truck: plan a tour and check for conflicts</span></a></figure>
-          <figure class="phone"><a href="../bilder/truck-fahrer-app.webp"><img src="../bilder/truck-fahrer-app.webp" alt="" width="720" height="1409" loading="lazy"><span class="cap">Driver app: reporting a trip</span></a></figure>
-          <figure class=""><a href="../bilder/truck-schwertransport.webp"><img src="../bilder/truck-schwertransport.webp" alt="" width="1500" height="711" loading="lazy"><span class="cap">Heavy haulage pre-check</span></a></figure>
-          <figure class=""><a href="../bilder/truck-rahmenauftraege.webp"><img src="../bilder/truck-rahmenauftraege.webp" alt="" width="1500" height="745" loading="lazy"><span class="cap">Framework orders</span></a></figure>
-          <figure class=""><a href="../bilder/truck-maengel.webp"><img src="../bilder/truck-maengel.webp" alt="" width="1500" height="745" loading="lazy"><span class="cap">Defects and blocked vehicles</span></a></figure>
-          <figure class=""><a href="../bilder/truck-schuettgut.webp"><img src="../bilder/truck-schuettgut.webp" alt="" width="1500" height="707" loading="lazy"><span class="cap">Bulk load calculator</span></a></figure>
-          <figure class=""><a href="../bilder/truck-dienstplan.webp"><img src="../bilder/truck-dienstplan.webp" alt="" width="1500" height="755" loading="lazy"><span class="cap">Rota</span></a></figure>
-          <figure class=""><a href="../bilder/truck-werkstatt.webp"><img src="../bilder/truck-werkstatt.webp" alt="" width="1500" height="716" loading="lazy"><span class="cap">HMS Truck: workshop calendar</span></a></figure>
-          <figure class=""><a href="../bilder/truck-kostenvoranschlag.webp"><img src="../bilder/truck-kostenvoranschlag.webp" alt="" width="1500" height="717" loading="lazy"><span class="cap">Quotes</span></a></figure>
-          <figure class=""><a href="../bilder/truck-reifenhotel.webp"><img src="../bilder/truck-reifenhotel.webp" alt="" width="1500" height="750" loading="lazy"><span class="cap">Tyre storage</span></a></figure>
-          <figure class=""><a href="../bilder/truck-offene-posten.webp"><img src="../bilder/truck-offene-posten.webp" alt="" width="1500" height="717" loading="lazy"><span class="cap">Open items</span></a></figure>
-        </div>
       </div>
     </section>
 
@@ -249,27 +158,6 @@
             <dd>As PDF, ready to send or for your tax advisor.</dd>
             <dt>Reports and working hours</dt>
             <dd>In HMS Truck as a CSV file, for further use in Excel or in accounting.</dd>
-          </dl>
-        </div>
-      </div>
-    </section>
-
-    <section class="block" aria-labelledby="ausblick-title">
-      <div class="wrap">
-        <div class="soon">
-          <h2 id="ausblick-title">Outlook and further development</h2>
-          <p>HMS is continuously being developed. These features are currently being built. Pilot companies can help shape them.</p>
-          <dl class="interfaces">
-            <div><dt>DATEV</dt>
-            <dd>Direct transfer for payroll and accounting.</dd></div>
-            <div><dt>Telematics</dt>
-            <dd>Vehicle positions, and orders sent straight to the vehicle.</dd></div>
-            <div><dt>Emergency gear release</dt>
-            <dd>Instructions for releasing the gear selector lock, right in the driver app.</dd></div>
-            <div><dt>Toll</dt>
-            <dd>Import Toll Collect trip records and match them to your trips.</dd></div>
-            <div><dt>Payroll preparation</dt>
-            <dd>Prepare hours and expenses for your tax adviser.</dd></div>
           </dl>
         </div>
       </div>

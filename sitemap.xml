@@ -45,6 +45,96 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.hms-hartmann.de/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hms-hartmann.de/"/>
   </url>
+  <url>
+    <loc>https://www.hms-hartmann.de/abschlepp/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hms-hartmann.de/abschlepp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hms-hartmann.de/en/abschlepp/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.hms-hartmann.de/pl/abschlepp/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://www.hms-hartmann.de/ro/abschlepp/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.hms-hartmann.de/tr/abschlepp/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hms-hartmann.de/abschlepp/"/>
+  </url>
+  <url>
+    <loc>https://www.hms-hartmann.de/en/abschlepp/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hms-hartmann.de/abschlepp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hms-hartmann.de/en/abschlepp/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.hms-hartmann.de/pl/abschlepp/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://www.hms-hartmann.de/ro/abschlepp/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.hms-hartmann.de/tr/abschlepp/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hms-hartmann.de/abschlepp/"/>
+  </url>
+  <url>
+    <loc>https://www.hms-hartmann.de/pl/abschlepp/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hms-hartmann.de/abschlepp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hms-hartmann.de/en/abschlepp/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.hms-hartmann.de/pl/abschlepp/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://www.hms-hartmann.de/ro/abschlepp/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.hms-hartmann.de/tr/abschlepp/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hms-hartmann.de/abschlepp/"/>
+  </url>
+  <url>
+    <loc>https://www.hms-hartmann.de/ro/abschlepp/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hms-hartmann.de/abschlepp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hms-hartmann.de/en/abschlepp/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.hms-hartmann.de/pl/abschlepp/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://www.hms-hartmann.de/ro/abschlepp/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.hms-hartmann.de/tr/abschlepp/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hms-hartmann.de/abschlepp/"/>
+  </url>
+  <url>
+    <loc>https://www.hms-hartmann.de/tr/abschlepp/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hms-hartmann.de/abschlepp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hms-hartmann.de/en/abschlepp/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.hms-hartmann.de/pl/abschlepp/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://www.hms-hartmann.de/ro/abschlepp/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.hms-hartmann.de/tr/abschlepp/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hms-hartmann.de/abschlepp/"/>
+  </url>
+  <url>
+    <loc>https://www.hms-hartmann.de/truck/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hms-hartmann.de/truck/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hms-hartmann.de/en/truck/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.hms-hartmann.de/pl/truck/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://www.hms-hartmann.de/ro/truck/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.hms-hartmann.de/tr/truck/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hms-hartmann.de/truck/"/>
+  </url>
+  <url>
+    <loc>https://www.hms-hartmann.de/en/truck/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hms-hartmann.de/truck/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hms-hartmann.de/en/truck/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.hms-hartmann.de/pl/truck/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://www.hms-hartmann.de/ro/truck/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.hms-hartmann.de/tr/truck/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hms-hartmann.de/truck/"/>
+  </url>
+  <url>
+    <loc>https://www.hms-hartmann.de/pl/truck/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hms-hartmann.de/truck/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hms-hartmann.de/en/truck/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.hms-hartmann.de/pl/truck/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://www.hms-hartmann.de/ro/truck/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.hms-hartmann.de/tr/truck/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hms-hartmann.de/truck/"/>
+  </url>
+  <url>
+    <loc>https://www.hms-hartmann.de/ro/truck/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hms-hartmann.de/truck/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hms-hartmann.de/en/truck/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.hms-hartmann.de/pl/truck/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://www.hms-hartmann.de/ro/truck/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.hms-hartmann.de/tr/truck/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hms-hartmann.de/truck/"/>
+  </url>
+  <url>
+    <loc>https://www.hms-hartmann.de/tr/truck/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.hms-hartmann.de/truck/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hms-hartmann.de/en/truck/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://www.hms-hartmann.de/pl/truck/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://www.hms-hartmann.de/ro/truck/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.hms-hartmann.de/tr/truck/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hms-hartmann.de/truck/"/>
+  </url>
   <url><loc>https://www.hms-hartmann.de/impressum.html</loc></url>
   <url><loc>https://www.hms-hartmann.de/datenschutz.html</loc></url>
 </urlset>

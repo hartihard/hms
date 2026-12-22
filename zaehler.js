@@ -24,4 +24,11 @@
     var target = event.target.closest('[data-klick]');
     if (target) send({ p: target.dataset.klick, t: target.dataset.klick, e: 'true' });
   });
+
+  // Filmstart je Film einmal pro Seitenaufruf zählen.
+  document.querySelectorAll('video[data-film]').forEach(function (video) {
+    video.addEventListener('play', function () {
+      send({ p: video.dataset.film, t: video.dataset.film, e: 'true' });
+    }, { once: true });
+  });
 })();

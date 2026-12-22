@@ -12,7 +12,7 @@
   <link rel="alternate" hreflang="ro" href="https://www.hms-hartmann.de/ro/">
   <link rel="alternate" hreflang="tr" href="https://www.hms-hartmann.de/tr/">
   <link rel="alternate" hreflang="x-default" href="https://www.hms-hartmann.de/">
-  <link rel="stylesheet" href="../style.css?v=453f44f6">
+  <link rel="stylesheet" href="../style.css?v=abf593d2">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="HMS – Hartmann Management Software">
@@ -51,8 +51,8 @@
       <a class="logo" href="./">H<span>M</span>S</a>
       <!--SPRACHEN--><div class="lang-switch" role="group" aria-label="Sprache / Language"><a href="../" lang="de" hreflang="de" title="Deutsch" aria-label="Deutsch">DE</a><a href="../en/" lang="en" hreflang="en" title="English" aria-label="English">EN</a><a href="../pl/" lang="pl" hreflang="pl" title="Polski" aria-label="Polski">PL</a><a href="../ro/" lang="ro" hreflang="ro" title="Română" aria-label="Română" aria-current="true">RO</a><a href="../tr/" lang="tr" hreflang="tr" title="Türkçe" aria-label="Türkçe">TR</a></div>
       <nav aria-label="Menu">
-        <a href="#software">Software</a>
-        <a href="#truck">HMS Truck</a>
+        <a href="abschlepp/">HMS Abschlepp</a>
+        <a href="truck/">HMS Truck</a>
         <a href="#fragen">Întrebări</a>
         <a href="#kontakt">Contact</a>
       </nav>
@@ -68,7 +68,8 @@
         <p class="claim"><strong>Datele dumneavoastră, fără cloud obligatoriu.</strong> HMS rulează pe propriul calculator din firma dumneavoastră. Șoferii sunt conectați pe drum prin aplicație.</p>
         <div class="actions">
           <a class="btn btn-primary" data-klick="klick-kontakt-button" href="#kontakt">Programați o demonstrație live</a>
-          <a class="btn btn-ghost" href="#software">Vezi modulele</a>
+          <a class="btn btn-ghost" href="abschlepp/">Vezi HMS Abschlepp</a>
+          <a class="btn btn-ghost" href="truck/">Vezi HMS Truck</a>
         </div>
         <ul class="trust">
           <li>Date stocate local</li>
@@ -78,131 +79,39 @@
       </div>
     </section>
 
+    <section id="software" class="block" aria-labelledby="produkte-title">
+      <div class="wrap">
+        <h2 id="produkte-title">Două programe, un singur sistem</h2>
+        <div class="duo">
+        <article class="product">
+          <a href="abschlepp/" tabindex="-1" aria-hidden="true"><img src="../bilder/abschlepp-auftrag.webp" alt="" width="1500" height="718"></a>
+          <div>
+            <h3>HMS Abschlepp</h3>
+            <p class="for">Pentru servicii de tractare și asistență rutieră</p>
+            <p>Preluați apelul, trimiteți șoferul, depozitați vehiculul și facturați.</p>
+            <a class="btn btn-primary" data-klick="klick-zu-abschlepp" href="abschlepp/">Vezi HMS Abschlepp</a>
+          </div>
+        </article>
+        <article class="product">
+          <a href="truck/" tabindex="-1" aria-hidden="true"><img src="../bilder/truck-disposition.webp" alt="" width="1500" height="716"></a>
+          <div>
+            <h3>HMS Truck</h3>
+            <p class="for">Pentru case de expediții și firme de transport</p>
+            <p>Planificați curse, gestionați flota și atelierul, programați personalul și emiteți facturi.</p>
+            <a class="btn btn-primary" data-klick="klick-zu-truck" href="truck/">Vezi HMS Truck</a>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
+
     <section class="video" aria-labelledby="video-title">
       <div class="wrap">
         <h2 id="video-title">HMS într-un minut</h2>
         <p>Ecrane reale din program: de la apel, prin aplicația șoferului, până la factură. Film în limba germană.</p>
-        <video controls preload="none" playsinline poster="../video/hms-film-v2.jpg" width="1920" height="1080">
-          <source src="../video/hms-film-v2.mp4" type="video/mp4">
+        <video data-film="film-hauptseite" controls preload="none" playsinline poster="../video/hms-film-v2.jpg" width="1920" height="1080">
+          <source src="../video/hms-film-v2.mp4" type="../video/mp4">
         </video>
-      </div>
-    </section>
-
-    <section id="software" class="features" aria-label="Software">
-      <div class="wrap grid products">
-        <article class="card">
-          <h2>HMS Abschlepp</h2>
-          <p>Pentru servicii de tractare și asistență rutieră</p>
-          <ul>
-            <li>De la apelul de urgență și dispecerat până la finalizarea intervenției</li>
-            <li>Preluați mai multe apeluri simultan, fiecare în fila sa</li>
-            <li>Aplicație pentru șoferi cu fotografii și documentarea situației înainte de începerea lucrului</li>
-            <li>Depozitarea vehiculelor cu taxe de staționare, predare și evidența vizitelor clienților</li>
-            <li>Facturare cu suplimente de noapte, de weekend și de recuperare</li>
-            <li>Fluxuri separate pentru recuperarea camioanelor și vehiculele de înaltă tensiune</li>
-            <li>Apel de urgență al șoferului: trei atingeri și biroul primește o alarmă</li>
-          </ul>
-          <p class="card-langs">Limbi: DE · EN · PL · RO · TR</p>
-        </article>
-        <article class="card">
-          <h2>HMS Truck</h2>
-          <p>Pentru case de expediții și firme de transport</p>
-          <ul>
-            <li>Planificarea comenzilor și a curselor</li>
-            <li>Parc auto, atelier și depozit într-un singur loc</li>
-            <li>Program de lucru și pontaj</li>
-            <li>Termene pentru inspecțiile germane HU, AU, SP, UVV și tahografe</li>
-            <li>Facturi și somații de plată</li>
-          </ul>
-          <p class="more"><a href="#truck">Toate zonele HMS Truck</a></p>
-          <p class="card-langs">Limbi: DE · EN · PL · RO · TR</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="block shots" aria-labelledby="shots-title">
-      <div class="wrap">
-        <h2 id="shots-title">Așa arată HMS Abschlepp</h2>
-        <p>Ecrane reale cu date de exemplu, în versiunea germană. Atingeți pentru mărire.</p>
-        <div class="shot-grid">
-          <figure class=""><a href="../bilder/abschlepp-auftrag.webp"><img src="../bilder/abschlepp-auftrag.webp" alt="" width="1500" height="718" loading="lazy"><span class="cap">HMS Abschlepp: preluarea comenzii</span></a></figure>
-          <figure class="phone"><a href="../bilder/fahrer-app.webp"><img src="../bilder/fahrer-app.webp" alt="" width="720" height="1503" loading="lazy"><span class="cap">Aplicația șoferului: pas cu pas prin intervenție</span></a></figure>
-          <figure class=""><a href="../bilder/abschlepp-verwahrung.webp"><img src="../bilder/abschlepp-verwahrung.webp" alt="" width="1500" height="798" loading="lazy"><span class="cap">HMS Abschlepp: vizita clientului la depozit</span></a></figure>
-        </div>
-      </div>
-    </section>
-
-    <section id="truck" class="truck" aria-labelledby="truck-title">
-      <div class="wrap">
-        <h2 id="truck-title">HMS Truck: toată firma de transport într-un singur program</h2>
-        <p class="lead">Planificarea, aplicația șoferului, flota, atelierul, depozitul, personalul și facturile lucrează împreună.</p>
-        <div class="areas">
-          <div>
-            <h3>Dispecerat</h3>
-            <ul>
-              <li>Comenzi grupate în curse, conflicte verificate înainte de alocare</li>
-              <li>Comenzi-cadru cu multe curse pentru același client</li>
-              <li>Gestionarea întâlnirilor pe traseu și a unităților de încărcare</li>
-              <li>Situația curentă: curse în desfășurare, vehicule blocate, defecte deschise</li>
-            </ul>
-          </div>
-          <div>
-            <h3>Marfă vrac și transport greu</h3>
-            <ul>
-              <li>Calculul încărcăturii admise și al numărului de curse</li>
-              <li>Înregistrarea greutăților și a tichetelor de cântar</li>
-              <li>Verificarea prealabilă a dimensiunilor și greutăților față de limite</li>
-            </ul>
-          </div>
-          <div>
-            <h3>Aplicația șoferului</h3>
-            <ul>
-              <li>Raportarea curselor pas cu pas</li>
-              <li>Control înainte de plecare și raportarea defectelor</li>
-              <li>Timp de lucru, sarcini și cereri de concediu</li>
-            </ul>
-          </div>
-          <div>
-            <h3>Flotă și atelier</h3>
-            <ul>
-              <li>Defectele critice blochează vehiculul în planificare</li>
-              <li>Calendar de atelier, lucrări și devize</li>
-              <li>Hotel de anvelope cu loc de depozitare și adâncimea profilului</li>
-            </ul>
-          </div>
-          <div>
-            <h3>Depozit și șantier</h3>
-            <ul>
-              <li>Stocuri pe locație, recepție și inventar</li>
-              <li>Logistica de șantier ca modul separat</li>
-            </ul>
-          </div>
-          <div>
-            <h3>Personal și facturi</h3>
-            <ul>
-              <li>Program de lucru, pontaj, concedii și concedii medicale</li>
-              <li>Facturi, plăți, solduri deschise și somații</li>
-            </ul>
-          </div>
-        </div>
-        <h3 class="sub">HMS Truck în film</h3>
-        <video controls preload="none" playsinline poster="../video/hms-truck-film.jpg" width="1920" height="1080">
-          <source src="../video/hms-truck-film.mp4" type="video/mp4">
-        </video>
-        <h3 class="sub">Imagini din HMS Truck</h3>
-        <div class="shot-grid">
-          <figure class=""><a href="../bilder/truck-disposition.webp"><img src="../bilder/truck-disposition.webp" alt="" width="1500" height="716" loading="lazy"><span class="cap">HMS Truck: planificarea turei și verificarea conflictelor</span></a></figure>
-          <figure class="phone"><a href="../bilder/truck-fahrer-app.webp"><img src="../bilder/truck-fahrer-app.webp" alt="" width="720" height="1409" loading="lazy"><span class="cap">Aplicația șoferului: raportarea unei curse</span></a></figure>
-          <figure class=""><a href="../bilder/truck-schwertransport.webp"><img src="../bilder/truck-schwertransport.webp" alt="" width="1500" height="711" loading="lazy"><span class="cap">Verificare prealabilă transport greu</span></a></figure>
-          <figure class=""><a href="../bilder/truck-rahmenauftraege.webp"><img src="../bilder/truck-rahmenauftraege.webp" alt="" width="1500" height="745" loading="lazy"><span class="cap">Comenzi-cadru</span></a></figure>
-          <figure class=""><a href="../bilder/truck-maengel.webp"><img src="../bilder/truck-maengel.webp" alt="" width="1500" height="745" loading="lazy"><span class="cap">Defecte și vehicule blocate</span></a></figure>
-          <figure class=""><a href="../bilder/truck-schuettgut.webp"><img src="../bilder/truck-schuettgut.webp" alt="" width="1500" height="707" loading="lazy"><span class="cap">Calculator pentru marfă vrac</span></a></figure>
-          <figure class=""><a href="../bilder/truck-dienstplan.webp"><img src="../bilder/truck-dienstplan.webp" alt="" width="1500" height="755" loading="lazy"><span class="cap">Program de lucru</span></a></figure>
-          <figure class=""><a href="../bilder/truck-werkstatt.webp"><img src="../bilder/truck-werkstatt.webp" alt="" width="1500" height="716" loading="lazy"><span class="cap">HMS Truck: calendarul atelierului</span></a></figure>
-          <figure class=""><a href="../bilder/truck-kostenvoranschlag.webp"><img src="../bilder/truck-kostenvoranschlag.webp" alt="" width="1500" height="717" loading="lazy"><span class="cap">Devize</span></a></figure>
-          <figure class=""><a href="../bilder/truck-reifenhotel.webp"><img src="../bilder/truck-reifenhotel.webp" alt="" width="1500" height="750" loading="lazy"><span class="cap">Hotel de anvelope</span></a></figure>
-          <figure class=""><a href="../bilder/truck-offene-posten.webp"><img src="../bilder/truck-offene-posten.webp" alt="" width="1500" height="717" loading="lazy"><span class="cap">Solduri deschise</span></a></figure>
-        </div>
       </div>
     </section>
 
@@ -249,27 +158,6 @@
             <dd>Ca PDF, gata de trimis sau pentru contabilul dumneavoastră.</dd>
             <dt>Rapoarte și ore de lucru</dt>
             <dd>În HMS Truck ca fișier CSV, pentru prelucrare în Excel sau la contabilitate.</dd>
-          </dl>
-        </div>
-      </div>
-    </section>
-
-    <section class="block" aria-labelledby="ausblick-title">
-      <div class="wrap">
-        <div class="soon">
-          <h2 id="ausblick-title">Perspective și dezvoltare</h2>
-          <p>HMS este dezvoltat continuu. Aceste funcții sunt în curs de realizare. Firmele pilot le pot modela împreună cu noi.</p>
-          <dl class="interfaces">
-            <div><dt>DATEV</dt>
-            <dd>Transfer direct pentru salarizare și contabilitate.</dd></div>
-            <div><dt>Telematică</dt>
-            <dd>Pozițiile vehiculelor și comenzi trimise direct în vehicul.</dd></div>
-            <div><dt>Deblocare de urgență</dt>
-            <dd>Instrucțiuni pentru deblocarea selectorului de viteze, direct în aplicația șoferului.</dd></div>
-            <div><dt>Taxe de drum</dt>
-            <dd>Importul evidenței curselor Toll Collect și asocierea cu cursele.</dd></div>
-            <div><dt>Pregătirea salarizării</dt>
-            <dd>Pregătirea orelor și a diurnelor pentru consultantul fiscal.</dd></div>
           </dl>
         </div>
       </div>
