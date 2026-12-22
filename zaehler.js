@@ -25,6 +25,11 @@
     if (target) send({ p: target.dataset.klick, t: target.dataset.klick, e: 'true' });
   });
 
+  // Klick-Demo: Beginn und Abschluss eines Ablaufs zählen.
+  document.addEventListener('hms-zaehlen', function (event) {
+    send({ p: event.detail, t: event.detail, e: 'true' });
+  });
+
   // Filmstart je Film einmal pro Seitenaufruf zählen.
   document.querySelectorAll('video[data-film]').forEach(function (video) {
     video.addEventListener('play', function () {

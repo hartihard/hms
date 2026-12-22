@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HMS Demo: ilgilenenler için erişim | HMS</title>
+  <meta name="description" content="Kişisel erişim kodunuzla programdan gerçek ekranlarda tıklayarak ilerleyin. Veriler uydurmadır. Ekranlar Almancadır.">
+  <!--HREFLANG--><link rel="canonical" href="https://www.hms-hartmann.de/tr/demo/">
+  <link rel="alternate" hreflang="de" href="https://www.hms-hartmann.de/demo/">
+  <link rel="alternate" hreflang="en" href="https://www.hms-hartmann.de/en/demo/">
+  <link rel="alternate" hreflang="pl" href="https://www.hms-hartmann.de/pl/demo/">
+  <link rel="alternate" hreflang="ro" href="https://www.hms-hartmann.de/ro/demo/">
+  <link rel="alternate" hreflang="tr" href="https://www.hms-hartmann.de/tr/demo/">
+  <link rel="alternate" hreflang="x-default" href="https://www.hms-hartmann.de/demo/">
+  <link rel="stylesheet" href="../../style.css?v=83c3983f">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <meta name="robots" content="noindex">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="HMS – Hartmann Management Software">
+  <meta property="og:title" content="HMS Demo: ilgilenenler için erişim | HMS">
+  <meta property="og:description" content="Kişisel erişim kodunuzla programdan gerçek ekranlarda tıklayarak ilerleyin. Veriler uydurmadır. Ekranlar Almancadır.">
+  <meta property="og:image" content="https://www.hms-hartmann.de/bilder/vorschau.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <script src="../../zaehler.js" defer></script>
+  <script src="../../demo.js" defer></script>
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <a class="logo" href="../">H<span>M</span>S</a>
+      <!--SPRACHEN--><div class="lang-switch" role="group" aria-label="Sprache / Language"><a href="../../demo/" lang="de" hreflang="de" title="Deutsch" aria-label="Deutsch">DE</a><a href="../../en/demo/" lang="en" hreflang="en" title="English" aria-label="English">EN</a><a href="../../pl/demo/" lang="pl" hreflang="pl" title="Polski" aria-label="Polski">PL</a><a href="../../ro/demo/" lang="ro" hreflang="ro" title="Română" aria-label="Română">RO</a><a href="../../tr/demo/" lang="tr" hreflang="tr" title="Türkçe" aria-label="Türkçe" aria-current="true">TR</a></div>
+      <nav aria-label="Menu">
+        <a href="../abschlepp/">HMS Abschlepp</a>
+        <a href="../truck/">HMS Truck</a>
+        <a href="../#fragen">Sorular</a>
+        <a href="#kontakt">İletişim</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero small" aria-labelledby="hero-title">
+      <div class="wrap">
+        <h1 id="hero-title">HMS'i deneyin</h1>
+        <p>Kişisel erişim kodunuzla programdan gerçek ekranlarda tıklayarak ilerleyin. Veriler uydurmadır. Ekranlar Almancadır.</p>
+        <form class="zugang">
+          <label for="code">Erişim kodu</label>
+          <div><input id="code" name="code" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXX-XXXX-XXXX-XXXX" required><button class="btn btn-primary" type="submit">Demoyu aç</button></div>
+          <p class="meldung" role="status"></p>
+        </form>
+        <p class="kein-code">Henüz kodunuz yok mu? Aşağıdan e-posta veya telefonla isteyin.</p>
+        <div class="texte" hidden><span data-text="falsch">Bu kod geçerli değil. Lütfen girişinizi kontrol edin veya bizimle iletişime geçin.</span><span data-text="laden">Demo yükleniyor …</span><span data-text="netz">Demo yüklenemedi. Lütfen daha sonra yeniden deneyin.</span><span data-text="zugang">Kişisel erişim</span></div>
+      </div>
+    </section>
+
+    <section class="block demo" aria-labelledby="demo-title" data-daten="../../demo/daten/" hidden>
+      <div class="wrap">
+        <h2 id="demo-title" tabindex="-1">Neyi denemek istersiniz?</h2>
+        <div class="wahl"></div>
+        <div class="buehne">
+          <p class="hinweis" aria-live="polite"><b></b><span></span></p>
+          <div class="schirm"><div class="bild"><img alt=""><button type="button" class="punkt"></button></div><span class="marke"></span></div>
+          <div class="steuer">
+            <button type="button" class="btn zurueck">Bir adım geri</button>
+            <button type="button" class="btn neu">Baştan başla</button>
+            <button type="button" class="btn btn-primary weiter" hidden>Sıradaki akışı deneyin</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="kontakt-title">
+      <div class="wrap split">
+        <div>
+          <h2>HMS iş akışınıza uyuyor mu?</h2>
+          <p>İşletmenizin ne yaptığını kısaca yazın veya arayın. Ardından tıklamalı demoya kişisel erişim alırsınız, sorularınızı da yanıtlarım.</p>
+          <p class="direct"><strong>Geliştiriciyle doğrudan iletişim.</strong> Çağrı merkezi yok, bekleme yok.</p>
+          <div class="actions">
+            <a class="btn btn-primary" data-klick="klick-anfrage-mail-demo" href="mailto:info@hms-hartmann.de?subject=Demo-Zugang%20HMS">Demo erişimini e-postayla isteyin</a>
+          </div>
+        </div>
+        <aside id="kontakt" class="contact" aria-labelledby="kontakt-title">
+          <h2 id="kontakt-title">İletişim</h2>
+          <p><strong>Daniel Hartmann</strong><br>HMS – Hartmann Management Software</p>
+          <p>Bahnhofstraße 13f<br>77767 Appenweier</p>
+          <p>Telefon: <a data-klick="klick-telefon-demo" href="tel:+4917621481295">+49 176 21481295</a></p>
+          <p>E-posta: <a data-klick="klick-email-demo" href="mailto:info@hms-hartmann.de">info@hms-hartmann.de</a></p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <a href="../../impressum.html">Künye (Almanca)</a>
+      <a href="../../datenschutz.html">Gizlilik (Almanca)</a>
+      <span>© 2026 Daniel Hartmann</span>
+    </div>
+  </footer>
+</body>
+</html>

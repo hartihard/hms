@@ -198,3 +198,40 @@ section.block .product p:last-of-type { margin-bottom: 24px; }
 .areas li { padding: 9px 0; border-top: 1px solid var(--line); }
 .areas li:first-child { border-top: 0; }
 .hero .langs { margin-top: 22px; font-size: .95rem; }
+
+/* Klick-Demo 23.12.2026 */
+.hero.small { padding: 48px 0 52px; }
+.demo [hidden] { display: none !important; }
+.wahl { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 22px; }
+.wahl button { padding: 11px 16px; border: 2px solid var(--ink); border-radius: var(--radius-s); background: transparent; color: var(--ink); font: inherit; font-weight: 700; cursor: pointer; }
+.wahl button:hover { border-color: var(--signal-deep); }
+.wahl button[aria-pressed="true"] { background: var(--ink); color: #fff; }
+.demo .hinweis { display: flex; align-items: center; gap: 14px; max-width: none; min-height: 64px; margin: 0; padding: 12px 18px; background: var(--signal); color: var(--ink); font-size: 1.15rem; font-weight: 700; line-height: 1.3; border-radius: 12px 12px 0 0; }
+.demo .hinweis b { flex: none; padding: 3px 9px; background: var(--ink); color: #fff; border-radius: var(--radius-s); font-size: .95rem; font-variant-numeric: tabular-nums; }
+.schirm { position: relative; overflow: hidden; margin: 0 auto; background: var(--card); box-shadow: 0 0 0 2px var(--ink); border-radius: 0 0 12px 12px; }
+.bild { position: absolute; left: 0; top: 0; transform-origin: 0 0; transition: transform .35s ease-out; }
+.bild img { display: block; width: 100%; height: 100%; }
+.punkt { position: absolute; padding: 0; border: 3px solid #d9480f; border-radius: 10px; background: rgba(242, 169, 0, .16); cursor: pointer; animation: puls 1.6s ease-in-out infinite; }
+.punkt.hier { animation: hier .5s ease-out 2, puls 1.6s ease-in-out 1s infinite; }
+@keyframes puls { 50% { box-shadow: 0 0 0 9px rgba(217, 72, 15, .22); } }
+@keyframes hier { 0% { transform: scale(1.25); } 100% { transform: scale(1); } }
+.buehne.handy .hinweis { max-width: 620px; margin: 0 auto; border-radius: 12px; }
+.buehne.handy .schirm { margin-top: 16px; border-radius: 26px; box-shadow: 0 0 0 9px var(--ink); }
+.steuer { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+.buehne.handy .steuer { justify-content: center; }
+.steuer .btn { font: inherit; font-weight: 700; cursor: pointer; color: var(--ink); }
+.steuer .btn:not(.btn-primary) { background: transparent; border-color: var(--ink); }
+.steuer .btn:disabled { opacity: .4; cursor: default; }
+.marke { position: absolute; right: 8px; bottom: 6px; padding: 2px 8px; background: rgba(22, 32, 42, .72); color: #fff; font-size: .75rem; border-radius: 4px; pointer-events: none; }
+.demo h2:focus { outline: none; }
+.zugang { margin-top: 26px; }
+.zugang[hidden], .kein-code[hidden], section.demo[hidden] { display: none; }
+.zugang label { display: block; margin-bottom: 6px; font-weight: 700; }
+.zugang div { display: flex; flex-wrap: wrap; gap: 10px; }
+.zugang input { flex: 0 1 300px; min-width: 0; width: 100%; padding: 12px 14px; border: 2px solid #fff; border-radius: var(--radius-s); background: #fff; color: var(--ink); font: 700 1.05rem ui-monospace, "Cascadia Mono", Consolas, monospace; letter-spacing: .04em; text-transform: uppercase; }
+.zugang button { font: inherit; font-weight: 700; cursor: pointer; }
+.zugang button:disabled { opacity: .6; }
+.hero .meldung { min-height: 1.6em; margin-top: 10px; color: var(--signal); font-size: 1rem; }
+.hero .kein-code { font-size: 1rem; }
+.zur-demo { margin-top: 18px; }
+@media (prefers-reduced-motion: reduce) { .bild { transition: none; } .punkt, .punkt.hier { animation: none; } }

@@ -13,9 +13,10 @@ from pathlib import Path
 WURZEL = Path(__file__).resolve().parents[1]
 BASIS = "https://www.hms-hartmann.de/"
 # Unterordner: (Schlüssel für den Titel, Schlüssel für die Beschreibung)
-SEITEN = {"": ("title", ("claim_b", "claim")), "abschlepp/": ("a_title", ("a_p",)), "truck/": ("k_title", ("tk_p",))}
-NUR_KOPF = ("title", "a_title", "k_title", "legal_de")
-DATEIEN = ("style.css", "zaehler.js", "impressum.html", "datenschutz.html", "favicon.svg", "video/", "bilder/")
+SEITEN = {"": ("title", ("claim_b", "claim")), "abschlepp/": ("a_title", ("a_p",)), "truck/": ("k_title", ("tk_p",)),
+          "demo/": ("dm_title", ("d_p",))}
+NUR_KOPF = ("title", "a_title", "k_title", "dm_title", "legal_de")
+DATEIEN = ("style.css", "zaehler.js", "impressum.html", "datenschutz.html", "favicon.svg", "video/", "bilder/", "demo.js", "demo/daten/")
 NAMEN = {"de": "Deutsch", "en": "English", "pl": "Polski", "ro": "Română", "tr": "Türkçe"}
 
 
@@ -43,7 +44,7 @@ def hreflang(aktiv, unter):
 def sitemap():
     zeilen = ['<?xml version="1.0" encoding="UTF-8"?>',
               '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
-    for unter in SEITEN:
+    for unter in (u for u in SEITEN if u != "demo/"):   # Demo-Zugang nicht für Suchmaschinen
         for aktiv in NAMEN:
             zeilen += ["  <url>", f"    <loc>{adresse(aktiv, unter)}</loc>"]
             zeilen += [f'    <xhtml:link rel="alternate" hreflang="{k}" href="{adresse(k, unter)}"/>' for k in NAMEN]
@@ -87,7 +88,7 @@ def uebersetze(seite, kuerzel, texte, deutsch, unter, gefunden):
     # Gemeinsame Dateien liegen eine Ebene höher als bei der deutschen Seite.
     hoch = "../" * unter.count("/")
     for datei in DATEIEN:
-        seite = ersetze(seite, f'="{hoch}{datei}', f'="../{hoch}{datei}')
+        seite = ersetze(seite, f'="{hoch}{datei}', f'="../{hoch}{datei}') if f'="{hoch}{datei}' in seite else seite
     return einbauen(seite, kuerzel, unter)
 
 
