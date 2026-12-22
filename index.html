@@ -12,7 +12,16 @@
   <link rel="alternate" hreflang="ro" href="https://www.hms-hartmann.de/ro/">
   <link rel="alternate" hreflang="tr" href="https://www.hms-hartmann.de/tr/">
   <link rel="alternate" hreflang="x-default" href="https://www.hms-hartmann.de/">
-  <link rel="stylesheet" href="style.css?v=f2aec939">
+  <link rel="stylesheet" href="style.css?v=fb2425b7">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="HMS – Hartmann Management Software">
+  <meta property="og:title" content="Dispositionssoftware für Abschleppdienst &amp; Transport (lokal) | HMS">
+  <meta property="og:description" content="HMS – Lokale Büro- und Dispositionssoftware für Abschleppdienste, Pannenhilfe und Speditionen. Ohne Cloud im eigenen Betrieb: Auftragsannahme, Fahrer-App, Verwahrung &amp; Abrechnung.">
+  <meta property="og:image" content="https://www.hms-hartmann.de/bilder/vorschau.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <script src="zaehler.js" defer></script>
   <script type="application/ld+json">
   {
@@ -71,9 +80,9 @@
     <section class="video" aria-labelledby="video-title">
       <div class="wrap">
         <h2 id="video-title">HMS in einer Minute</h2>
-        <p>Vom Notruf über die Fahrer-App bis zur fertigen Rechnung, ohne doppeltes Abtippen.</p>
-        <video controls preload="none" playsinline poster="video/hms-werbefilm.jpg" width="1280" height="720">
-          <source src="video/hms-werbefilm.mp4" type="video/mp4">
+        <p>Echte Bildschirmansichten: vom Anruf über die Fahrer-App bis zur Rechnung.</p>
+        <video controls preload="none" playsinline poster="video/hms-film-v2.jpg" width="1920" height="1080">
+          <source src="video/hms-film-v2.mp4" type="video/mp4">
         </video>
       </div>
     </section>
@@ -85,11 +94,14 @@
           <p>Für Abschlepp- und Pannendienste</p>
           <ul>
             <li>Vom Notruf über die Disposition bis zum abgeschlossenen Einsatz</li>
-            <li>Fahrer-App mit Fotodokumentation und Statusmeldungen</li>
-            <li>Verwahrung mit Standgeldberechnung und Herausgabe</li>
+            <li>Mehrere Anrufe gleichzeitig annehmen, jeder in einem eigenen Reiter</li>
+            <li>Fahrer-App mit Fotos und Lagedokumentation vor Arbeitsbeginn</li>
+            <li>Verwahrung mit Standgeld, Herausgabe und Nachweis der Kundenbesuche</li>
             <li>Abrechnung mit Nacht-, Wochenend- und Bergungszuschlägen</li>
+            <li>Eigene Abläufe für Lkw-Bergung und Hochvolt-Fahrzeuge</li>
+            <li>Fahrer-Notruf: dreimal tippen, und das Büro bekommt einen Alarm</li>
           </ul>
-          <p class="card-langs">Sprachen: DE · EN</p>
+          <p class="card-langs">Sprachen: DE · EN · PL · RO · TR</p>
         </article>
         <article class="card">
           <h2>HMS Truck</h2>
@@ -98,10 +110,25 @@
             <li>Aufträge und Touren planen</li>
             <li>Fuhrpark, Werkstatt und Lager verbinden</li>
             <li>Dienstplan und Arbeitszeiterfassung</li>
+            <li>Prüffristen für HU, AU, SP, UVV und Fahrtenschreiber</li>
             <li>Rechnungen und Mahnwesen</li>
           </ul>
           <p class="card-langs">Sprachen: DE · EN · PL · RO · TR</p>
         </article>
+      </div>
+    </section>
+
+    <section class="block shots" aria-labelledby="shots-title">
+      <div class="wrap">
+        <h2 id="shots-title">So sieht HMS aus</h2>
+        <p>Echte Ansichten aus dem Programm mit Beispieldaten. Zum Vergrößern antippen.</p>
+        <div class="shot-grid">
+          <figure class=""><a href="bilder/abschlepp-auftrag.webp"><img src="bilder/abschlepp-auftrag.webp" alt="" width="1500" height="718" loading="lazy"><span class="cap">HMS Abschlepp: Auftrag aufnehmen</span></a></figure>
+          <figure class="phone"><a href="bilder/fahrer-app.webp"><img src="bilder/fahrer-app.webp" alt="" width="720" height="1503" loading="lazy"><span class="cap">Fahrer-App: Schritt für Schritt durch den Einsatz</span></a></figure>
+          <figure class=""><a href="bilder/abschlepp-verwahrung.webp"><img src="bilder/abschlepp-verwahrung.webp" alt="" width="1500" height="798" loading="lazy"><span class="cap">HMS Abschlepp: Kundenbesuch in der Verwahrung</span></a></figure>
+          <figure class=""><a href="bilder/truck-disposition.webp"><img src="bilder/truck-disposition.webp" alt="" width="1500" height="716" loading="lazy"><span class="cap">HMS Truck: Tour planen und auf Konflikte prüfen</span></a></figure>
+          <figure class=""><a href="bilder/truck-werkstatt.webp"><img src="bilder/truck-werkstatt.webp" alt="" width="1500" height="716" loading="lazy"><span class="cap">HMS Truck: Werkstattkalender</span></a></figure>
+        </div>
       </div>
     </section>
 
@@ -165,8 +192,10 @@
             <dd>Fahrzeugpositionen und Aufträge direkt ins Fahrzeug.</dd></div>
             <div><dt>Notentriegelung</dt>
             <dd>Anleitungen zum Lösen der Wählhebelsperre, direkt in der Fahrer-App.</dd></div>
-            <div><dt>Fahrer-Notruf</dt>
-            <dd>Dreimal tippen, und das Büro bekommt einen Alarm.</dd></div>
+            <div><dt>Maut</dt>
+            <dd>Einzelfahrtennachweis von Toll Collect einlesen und Fahrten zuordnen.</dd></div>
+            <div><dt>Lohnvorbereitung</dt>
+            <dd>Stunden und Spesen für den Steuerberater vorbereiten.</dd></div>
           </dl>
         </div>
       </div>

@@ -12,7 +12,16 @@
   <link rel="alternate" hreflang="ro" href="https://www.hms-hartmann.de/ro/">
   <link rel="alternate" hreflang="tr" href="https://www.hms-hartmann.de/tr/">
   <link rel="alternate" hreflang="x-default" href="https://www.hms-hartmann.de/">
-  <link rel="stylesheet" href="../style.css?v=f2aec939">
+  <link rel="stylesheet" href="../style.css?v=fb2425b7">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="HMS – Hartmann Management Software">
+  <meta property="og:title" content="Oprogramowanie dla pomocy drogowej i firm transportowych | HMS Hartmann">
+  <meta property="og:description" content="Oprogramowanie dla pomocy drogowej i firm transportowych. Państwa dane, bez przymusu chmury. HMS działa na Państwa własnym komputerze w firmie. Kierowcy są w trasie połączeni przez aplikację.">
+  <meta property="og:image" content="https://www.hms-hartmann.de/bilder/vorschau.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <script src="../zaehler.js" defer></script>
   <script type="application/ld+json">
   {
@@ -71,9 +80,9 @@
     <section class="video" aria-labelledby="video-title">
       <div class="wrap">
         <h2 id="video-title">HMS w minutę</h2>
-        <p>Od zgłoszenia przez aplikację kierowcy aż po gotową fakturę, bez podwójnego przepisywania.</p>
-        <video controls preload="none" playsinline poster="../video/hms-werbefilm.jpg" width="1280" height="720">
-          <source src="../video/hms-werbefilm.mp4" type="video/mp4">
+        <p>Prawdziwe widoki programu: od telefonu przez aplikację kierowcy po fakturę. Film w języku niemieckim.</p>
+        <video controls preload="none" playsinline poster="../video/hms-film-v2.jpg" width="1920" height="1080">
+          <source src="../video/hms-film-v2.mp4" type="video/mp4">
         </video>
       </div>
     </section>
@@ -85,11 +94,14 @@
           <p>Dla firm holowniczych i pomocy drogowej</p>
           <ul>
             <li>Od zgłoszenia przez dyspozycję aż po zakończenie interwencji</li>
-            <li>Aplikacja dla kierowców z dokumentacją zdjęciową i statusami</li>
-            <li>Przechowywanie pojazdów z naliczaniem opłat parkingowych i wydawaniem</li>
+            <li>Przyjmowanie kilku telefonów naraz, każdy w osobnej karcie</li>
+            <li>Aplikacja kierowcy ze zdjęciami i dokumentacją sytuacji przed rozpoczęciem pracy</li>
+            <li>Przechowywanie pojazdów z opłatami postojowymi, wydaniem i rejestrem wizyt klientów</li>
             <li>Rozliczenia z dopłatami nocnymi, weekendowymi i za wyciąganie pojazdów</li>
+            <li>Osobne procedury dla holowania ciężarówek i pojazdów wysokonapięciowych</li>
+            <li>Alarm kierowcy: trzy dotknięcia i biuro otrzymuje alarm</li>
           </ul>
-          <p class="card-langs">Języki: DE · EN</p>
+          <p class="card-langs">Języki: DE · EN · PL · RO · TR</p>
         </article>
         <article class="card">
           <h2>HMS Truck</h2>
@@ -98,10 +110,25 @@
             <li>Planowanie zleceń i tras</li>
             <li>Połączenie floty, warsztatu i magazynu</li>
             <li>Grafik pracy i ewidencja czasu pracy</li>
+            <li>Terminy niemieckich przeglądów HU, AU, SP, UVV oraz tachografów</li>
             <li>Faktury i wezwania do zapłaty</li>
           </ul>
           <p class="card-langs">Języki: DE · EN · PL · RO · TR</p>
         </article>
+      </div>
+    </section>
+
+    <section class="block shots" aria-labelledby="shots-title">
+      <div class="wrap">
+        <h2 id="shots-title">Tak wygląda HMS</h2>
+        <p>Prawdziwe widoki programu z przykładowymi danymi, w wersji niemieckiej. Dotknij, aby powiększyć.</p>
+        <div class="shot-grid">
+          <figure class=""><a href="../bilder/abschlepp-auftrag.webp"><img src="../bilder/abschlepp-auftrag.webp" alt="" width="1500" height="718" loading="lazy"><span class="cap">HMS Abschlepp: przyjęcie zlecenia</span></a></figure>
+          <figure class="phone"><a href="../bilder/fahrer-app.webp"><img src="../bilder/fahrer-app.webp" alt="" width="720" height="1503" loading="lazy"><span class="cap">Aplikacja kierowcy: krok po kroku przez zlecenie</span></a></figure>
+          <figure class=""><a href="../bilder/abschlepp-verwahrung.webp"><img src="../bilder/abschlepp-verwahrung.webp" alt="" width="1500" height="798" loading="lazy"><span class="cap">HMS Abschlepp: wizyta klienta na parkingu depozytowym</span></a></figure>
+          <figure class=""><a href="../bilder/truck-disposition.webp"><img src="../bilder/truck-disposition.webp" alt="" width="1500" height="716" loading="lazy"><span class="cap">HMS Truck: planowanie trasy i sprawdzanie konfliktów</span></a></figure>
+          <figure class=""><a href="../bilder/truck-werkstatt.webp"><img src="../bilder/truck-werkstatt.webp" alt="" width="1500" height="716" loading="lazy"><span class="cap">HMS Truck: kalendarz warsztatu</span></a></figure>
+        </div>
       </div>
     </section>
 
@@ -165,8 +192,10 @@
             <dd>Pozycje pojazdów i zlecenia wysyłane bezpośrednio do pojazdu.</dd></div>
             <div><dt>Awaryjne odblokowanie</dt>
             <dd>Instrukcje zwalniania blokady dźwigni zmiany biegów, bezpośrednio w aplikacji kierowcy.</dd></div>
-            <div><dt>Alarm kierowcy</dt>
-            <dd>Trzy dotknięcia i biuro otrzymuje alarm.</dd></div>
+            <div><dt>Opłaty drogowe</dt>
+            <dd>Import wykazu przejazdów Toll Collect i przypisanie do tras.</dd></div>
+            <div><dt>Przygotowanie płac</dt>
+            <dd>Przygotowanie godzin i diet dla doradcy podatkowego.</dd></div>
           </dl>
         </div>
       </div>

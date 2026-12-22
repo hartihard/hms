@@ -50,6 +50,9 @@ def uebersetze(seite, kuerzel, texte, deutsch):
     seite = ersetze(seite, '<html lang="de">', f'<html lang="{kuerzel}">')
     seite = re.sub(r"<title>.*?</title>", lambda _: f"<title>{t['title']} | HMS Hartmann</title>", seite)
     seite = re.sub(r'(<meta name="description" content=").*?(">)', lambda m: m[1] + html.escape(f"{texte['title']}. {texte['claim_b']} {texte['claim']}") + m[2], seite)
+    beschreibung = html.escape(f"{texte['title']}. {texte['claim_b']} {texte['claim']}")
+    seite = re.sub(r'(<meta property="og:title" content=").*?(">)', lambda m: m[1] + html.escape(f"{texte['title']} | HMS Hartmann") + m[2], seite)
+    seite = re.sub(r'(<meta property="og:description" content=").*?(">)', lambda m: m[1] + beschreibung + m[2], seite)
     # Lange Texte zuerst, jeweils nur als vollständiger Textknoten.
     for k in sorted((k for k in d if k not in ("title", "legal_de")), key=lambda k: -len(d[k])):
         muster = re.compile(r"(>\s*)" + re.escape(d[k]) + r"(\s*<|:\s*<)")
@@ -59,7 +62,8 @@ def uebersetze(seite, kuerzel, texte, deutsch):
     for k in ("imprint", "privacy"):
         seite = ersetze(seite, f">{t[k]}</a>", f">{t[k]} ({t['legal_de']})</a>")
     seite = ersetze(seite, 'aria-label="Hauptnavigation"', 'aria-label="Menu"')
-    for datei in ("style.css", "zaehler.js", "impressum.html", "datenschutz.html", "video/hms-werbefilm.mp4", "video/hms-werbefilm.jpg"):
+    for datei in ("style.css", "zaehler.js", "impressum.html", "datenschutz.html", "favicon.svg", "video/hms-film-v2.mp4", "video/hms-film-v2.jpg",
+                  *(f"bilder/{n}.webp" for n in ("abschlepp-auftrag", "fahrer-app", "abschlepp-verwahrung", "truck-disposition", "truck-werkstatt"))):
         seite = ersetze(seite, f'="{datei}"', f'="../{datei}"')
     return einbauen(seite, kuerzel)
 
